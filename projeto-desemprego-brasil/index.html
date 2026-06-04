@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Desemprego no Brasil 2015–2024</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter',sans-serif;background:#f4f7fb;color:#1a2a3a}
+    header{background:linear-gradient(135deg,#0d2f5e,#1a6ab1);color:#fff;padding:64px 40px;text-align:center}
+    header h1{font-size:2.4rem;font-weight:800;margin-bottom:10px}
+    header p{font-size:1.05rem;opacity:.85;max-width:620px;margin:0 auto 28px}
+    .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 26px;border-radius:8px;font-weight:700;font-size:.95rem;text-decoration:none;transition:.15s}
+    .btn:hover{transform:translateY(-2px);opacity:.9}
+    .btn-w{background:#fff;color:#0d2f5e}
+    .btn-o{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.45)}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+    section{padding:60px 0}
+    .sec-title{font-size:1.55rem;font-weight:800;color:#0d2f5e;margin-bottom:6px}
+    .sec-sub{font-size:.95rem;color:#666;margin-bottom:30px}
+    .kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+    .kpi{background:#fff;border-radius:14px;padding:22px 20px;border-left:5px solid #1a6ab1;box-shadow:0 2px 12px rgba(0,0,0,.07)}
+    .kpi-l{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:#999}
+    .kpi-v{font-size:1.9rem;font-weight:800;color:#0d2f5e;margin:4px 0 2px}
+    .kpi-n{font-size:.78rem;color:#bbb}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+    .card{background:#fff;border-radius:14px;padding:26px 22px;box-shadow:0 2px 12px rgba(0,0,0,.07)}
+    .card-icon{font-size:2rem;margin-bottom:12px}
+    .card h3{font-size:1rem;font-weight:700;color:#0d2f5e;margin-bottom:6px}
+    .card p{font-size:.88rem;color:#555;line-height:1.65}
+    .tech-list{display:flex;flex-wrap:wrap;gap:10px}
+    .badge{background:#e8f0fb;color:#1a6ab1;border-radius:20px;padding:7px 18px;font-size:.85rem;font-weight:600}
+    footer{background:#0d2f5e;color:rgba(255,255,255,.55);text-align:center;padding:28px 20px;font-size:.85rem}
+    footer a{color:#7ab3f0;text-decoration:none}
+  </style>
+</head>
+<body>
+<header>
+  <h1>📊 Evolução do Desemprego no Brasil</h1>
+  <p>Análise interativa das taxas de desemprego entre 2015 e 2024 — regiões, estados, setores e tendências econômicas.</p>
+  <div class="btns">
+    <a href="https://seu-usuario-projeto-desemprego.streamlit.app" class="btn btn-w" target="_blank">🚀 Abrir Dashboard</a>
+    <a href="https://github.com/seu-usuario/projeto-desemprego-brasil" class="btn btn-o" target="_blank">💻 Ver no GitHub</a>
+    <a href="notebooks/analise_desemprego.ipynb" class="btn btn-o">📓 Notebook</a>
+  </div>
+</header>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-title">🎯 Indicadores do Período</div>
+    <div class="sec-sub">Dataset simulado · 800 registros · 20 estados · 10 anos · 4 trimestres</div>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-l">Taxa Média Desemprego</div><div class="kpi-v">~12%</div><div class="kpi-n">Média 2015–2024</div></div>
+      <div class="kpi"><div class="kpi-l">Registros Analisados</div><div class="kpi-v">800</div><div class="kpi-n">UF × Ano × Trimestre</div></div>
+      <div class="kpi"><div class="kpi-l">Regiões</div><div class="kpi-v">5</div><div class="kpi-n">Norte, NE, CO, SE, Sul</div></div>
+      <div class="kpi"><div class="kpi-l">Setores</div><div class="kpi-v">5</div><div class="kpi-n">Construção, Comércio...</div></div>
+      <div class="kpi"><div class="kpi-l">Período</div><div class="kpi-v">10 anos</div><div class="kpi-n">2015 → 2024</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-title">⚙️ Funcionalidades</div>
+    <div class="sec-sub">Visualizações interativas com filtros dinâmicos</div>
+    <div class="cards">
+      <div class="card"><div class="card-icon">📈</div><h3>Linha Temporal</h3><p>Evolução trimestral do desemprego e inflação com identificação de períodos críticos.</p></div>
+      <div class="card"><div class="card-icon">🗺️</div><h3>Comparação Regional</h3><p>Ranking de estados e regiões com gráficos de barras coloridos por intensidade.</p></div>
+      <div class="card"><div class="card-icon">💰</div><h3>Renda × Desemprego</h3><p>Dispersão interativa revelando correlação entre renda média e taxa de desemprego.</p></div>
+      <div class="card"><div class="card-icon">🗓️</div><h3>Heatmap Trimestral</h3><p>Padrões sazonais e variações anuais da taxa de desemprego em mapa de calor.</p></div>
+      <div class="card"><div class="card-icon">🏭</div><h3>Análise Setorial</h3><p>Evolução separada por setor: construção, comércio, serviços, indústria e agropecuária.</p></div>
+      <div class="card"><div class="card-icon">📝</div><h3>Conclusão Executiva</h3><p>Interpretação automática gerada a partir dos dados filtrados com recomendações.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-title">🛠️ Tecnologias</div>
+    <div class="sec-sub">Stack completa de análise e visualização de dados</div>
+    <div class="tech-list">
+      <span class="badge">Python 3.11</span>
+      <span class="badge">Streamlit</span>
+      <span class="badge">Pandas</span>
+      <span class="badge">Plotly</span>
+      <span class="badge">Matplotlib</span>
+      <span class="badge">Seaborn</span>
+      <span class="badge">NumPy</span>
+      <span class="badge">GitHub Pages</span>
+      <span class="badge">Streamlit Cloud</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Projeto G2 – Tema 4 · Análise e Visualização de Dados · 2024</p>
+  <p style="margin-top:6px">
+    <a href="https://github.com/seu-usuario/projeto-desemprego-brasil">GitHub</a> ·
+    <a href="https://seu-usuario-projeto-desemprego.streamlit.app">Dashboard</a>
+  </p>
+</footer>
+</body>
+</html>
